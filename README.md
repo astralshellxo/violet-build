@@ -1,2 +1,5 @@
 # violet-build
-Lightweight Perl utilities and helpers (violet-build)
+
+Lightweight `Perl` utilities maintained by @astralshellxo.
+
+- Focus: Mobile-first screens for people on 3G.
